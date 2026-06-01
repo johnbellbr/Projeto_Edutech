@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTech Dash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Painel Escolar Integrado</h1>
+
+    <form id="formAluno">
+        <input id="nome" placeholder="Nome do aluno" required>
+
+        <input id="nota1" type="number" step="0.1" placeholder="Nota 1" required>
+
+        <input id="nota2" type="number" step="0.1" placeholder="Nota 2" required>
+
+        <input id="nota3" type="number" step="0.1" placeholder="Nota 3" required>
+
+        <input id="presencas" type="number" placeholder="Presenças" required>
+
+        <input id="aulas" type="number" placeholder="Total de aulas" required>
+
+        <input id="telefone" placeholder="Telefone">
+
+        <input id="email" type="email" placeholder="Email">
+
+        <button type="submit">
+            Cadastrar Estudante
+        </button>
+    </form>
+
+    <input id="busca" placeholder="Buscar aluno">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Média</th>
+                <th>Frequência</th>
+                <th>Situação</th>
+                <th>Conceito</th>
+                <th>Contato</th>
+            </tr>
+        </thead>
+
+        <tbody id="tabelaAlunos"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
